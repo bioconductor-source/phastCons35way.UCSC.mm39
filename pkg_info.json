@@ -1,0 +1,8 @@
+{
+  "filename": "phastCons35way.UCSC.mm39_3.16.0.tar.gz",
+  "maintainer": "Robert Castelo <robert.castelo@upf.edu>",
+  "package": "phastCons35way.UCSC.mm39",
+  "source_ver": "src/contrib/phastCons35way.UCSC.mm39_3.16.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/phastCons35way.UCSC.mm39_3.16.0.tar.gz",
+  "version": "3.16.0"
+}
